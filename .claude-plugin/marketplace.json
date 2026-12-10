@@ -1,0 +1,14 @@
+{
+  "name": "heeun-skills",
+  "description": "heeun98의 Claude Code 스킬 모음",
+  "owner": {
+    "name": "heeun98"
+  },
+  "plugins": [
+    {
+      "name": "heeun",
+      "source": "./",
+      "description": "TDD 사이클(설계 → 기능 목록 → Red-Green-Refactor) 기반 개발 지원"
+    }
+  ]
+}

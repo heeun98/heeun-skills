@@ -1,0 +1,8 @@
+{
+  "name": "heeun",
+  "description": "요구사항 분석 → Object Graph 설계 → 기능 목록 생성 → Red-Green-Refactor 구현까지 TDD 전 과정을 지원하는 스킬 모음",
+  "author": {
+    "name": "heeun98"
+  },
+  "repository": "https://github.com/heeun98/heeun-skills"
+}
